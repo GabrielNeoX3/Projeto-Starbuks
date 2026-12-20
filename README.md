@@ -1,33 +1,41 @@
 # Projeto Starbucks
 
-Bem-vindo ao projeto Starbucks! Este é um site que simula a experiência do aplicativo da Starbucks, 
-permitindo que os usuários explorem diferentes bebidas e naveguem pelo site.
+Página inspirada na experiência da Starbucks, com a chamada **“It's not just Coffee, It's Starbucks”** e troca interativa da imagem do copo e da cor do círculo de fundo ao selecionar cada bebida.
 
-## Tecnologias Utilizadas
-
-- **HTML**: Estrutura básica do site
-- **CSS**: Estilização do layout e design
-- **JavaScript**: Funcionalidades interativas
-
-## Como Usar
-
-1. **Clone o repositório**: 
-   ```bash
-   git clone https://github.com/seuusuario/projeto-starbucks.git
-   Abra o arquivo index.html no seu navegador.
-
-Navegue pelo site: Você pode clicar nas diferentes seções para explorar as bebidas e fazer pedidos.
+> Projeto de estudo, sem vínculo com a Starbucks. As marcas e imagens pertencem aos seus respectivos detentores.
 
 ## Funcionalidades
 
-Exibição de diferentes tipos de bebidas.
-Interações dinâmicas com JavaScript.
+- Exibição de três bebidas com miniaturas selecionáveis;
+- troca da imagem principal do copo com JavaScript;
+- mudança da cor do círculo decorativo conforme a bebida escolhida;
+- layout estilizado em CSS.
 
-## Contribuições
-Contribuições são bem-vindas! Se você tiver sugestões ou melhorias, sinta-se à vontade para abrir uma issue ou enviar um pull request.
+## Tecnologias
 
-## Contato
-Se você tiver alguma dúvida, pode entrar em contato comigo pelo e-mail: gabriel.grp@gmail.com
+- HTML5
+- CSS3
+- JavaScript, com manipulação do DOM
 
-Obrigado por visitar o projeto Starbucks! Espero que você goste!
+## Estrutura
 
+```text
+Projeto-Starbuks/
+├── index.html
+├── style.css
+├── scripts.js     # troca de imagem e de cor
+└── img/           # logo, copos e miniaturas
+```
+
+## Como executar
+
+```bash
+git clone https://github.com/GabrielNeoX3/Projeto-Starbuks.git
+cd Projeto-Starbuks
+```
+
+Depois, abra o `index.html` no navegador. Não é necessário instalar dependências.
+
+## Autor
+
+[Gabriel Ribeiro Pinto (NeoX3)](https://github.com/GabrielNeoX3) · [LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-pinto/) · [Instagram](https://www.instagram.com/g.ribeiro.p/) · gabriel.grp@gmail.com
